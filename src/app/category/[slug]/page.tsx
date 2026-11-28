@@ -99,6 +99,5 @@ export default async function CategoryPage({ params, searchParams }: Props) {
         <Link aria-disabled={currentPage === pageCount} className={currentPage === pageCount ? "pointer-events-none text-sm text-slate-300" : "text-sm font-bold text-[#635bff]"} href={`/category/${slug}?page=${currentPage + 1}`}>Next →</Link>
       </nav>}
     </section>
-    <footer className="border-t border-slate-200 bg-white py-8 text-center text-xs text-slate-600">© {new Date().getFullYear()} PaulNova · Technology. Intelligence. Opportunities.</footer>
   </main>;
 }
