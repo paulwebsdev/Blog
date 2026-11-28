@@ -37,7 +37,7 @@ export default function SiteFooter() {
             ))}
           </nav>
           <div className="space-y-1 text-xs text-slate-500">
-            <p>Created and owned by PaulNova.</p>
+            <p>Created and owned by Dsquare.</p>
             <p>© {new Date().getFullYear()} PaulNova. All rights reserved.</p>
           </div>
         </div>
