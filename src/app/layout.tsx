@@ -6,6 +6,7 @@ import CookieConsent from "@/components/CookieConsent";
 import NewsletterPopup from "@/components/NewsletterPopup";
 import PageViewTracker from "@/components/PageViewTracker";
 import SocialLinks from "@/components/SocialLinks";
+import SiteFooter from "@/components/SiteFooter";
 import SiteStructuredData from "@/components/SiteStructuredData";
 import { createClient } from "@/lib/supabase/server";
 
@@ -48,5 +49,5 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en"><body>{children}<SiteStructuredData /><SocialLinks /><GoogleAnalytics /><AdSenseScript /><PageViewTracker /><CookieConsent /><NewsletterPopup /></body></html>;
+  return <html lang="en"><body>{children}<SiteFooter /><SiteStructuredData /><SocialLinks /><GoogleAnalytics /><AdSenseScript /><PageViewTracker /><CookieConsent /><NewsletterPopup /></body></html>;
 }
