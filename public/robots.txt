@@ -1,5 +1,7 @@
+# PaulNova public crawling rules
 User-agent: *
 Allow: /
+Allow: /articles/
 Disallow: /admin
 Disallow: /bookmarks
 Disallow: /search
